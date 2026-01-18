@@ -49,8 +49,9 @@ This project was built by our team. Huge thanks to everyone who contributed!
 
 | Name | Role | GitHub |
 |------|------|--------|
-| **Rizky Noviansyah** | [@junoov](https://github.com/junoov) |
-| **Sigit Nurrahman**  | [@sigitnurrahman58](https://github.com/sigitnurrahman58) |
+| **Rizky Noviansyah** | Lead Developer | [@junoov](https://github.com/junoov) |
+| **Sigit Nurrahman**  | Developer | [@sigitnurrahman58](https://github.com/sigitnurrahman58) |
+| **Haryansyah Dwi Nugroho**  | Developer | [@Haryansyah15](https://github.com/Haryansyah15) |
 
 
 ## 💻 Installation Guide
